@@ -1,4 +1,3 @@
-<img width="466" height="702" alt="image" src="https://github.com/user-attachments/assets/c79cd11e-ce28-4f95-9fdb-04b01fb3ddaf" />
 # Windows 11 Ricing: my config files
 
 Config files from my YouTube video on customizing Windows 11 to look like Linux.
